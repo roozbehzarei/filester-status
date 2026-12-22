@@ -4,17 +4,17 @@
     "url": "https://litterbox.catbox.moe",
     "icon": "https://icons.duckduckgo.com/ip3/litterbox.catbox.moe.ico",
     "slug": "catbox-litterbox",
-    "status": "down",
+    "status": "up",
     "uptime": "97.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.03%",
     "time": 3296,
-    "timeDay": 0,
-    "timeWeek": 341,
-    "timeMonth": 4416,
-    "timeYear": 3116,
+    "timeDay": 138,
+    "timeWeek": 316,
+    "timeMonth": 4273,
+    "timeYear": 3109,
     "dailyMinutesDown": {
       "2025-12-24": 363,
       "2025-12-25": 153,
@@ -89,7 +89,8 @@
       "2026-10-22": 635,
       "2026-10-21": 81,
       "2026-11-04": 32,
-      "2026-11-03": 239
+      "2026-11-03": 239,
+      "2026-12-22": 1
     }
   }
 ]
